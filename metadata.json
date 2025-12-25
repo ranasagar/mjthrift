@@ -1,0 +1,8 @@
+{
+  "name": "Milijuli - Modern Thrift Mall",
+  "description": "Nepal's first premium thrift marketplace featuring auctions, gamified haggling, and multi-vendor shops.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
